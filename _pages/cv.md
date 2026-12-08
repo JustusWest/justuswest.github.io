@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-[Download my CV (PDF)](/files/Michael_West_CV_oct_2026.pdf)
+[Download my CV (PDF)](/files/Michael_West_CV_Nov_26.pdf)
 
 # Academic appointments
 
@@ -23,6 +23,9 @@ redirect_from:
 - B.S., Computer Science (Dual Major in Psychology), Loyola Marymount University, May 2020
 
 # Research experience
+
+[To learn more about my research interests, see my Research Statement!](/files/Research-Statement.pdf)
+
 
 - Fall 2021 - Spring 2026: Graduate Research Assistant, Temple University, Department of Computer and Information Science
   - Advisor: Dr. Eduard Dragut
